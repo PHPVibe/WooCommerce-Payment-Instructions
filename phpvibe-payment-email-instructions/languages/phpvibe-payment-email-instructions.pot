@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PHPVibe Payment Email Instructions 1.0.3\n"
+"Report-Msgid-Bugs-To: https://PHPVibe.com/\n"
+"POT-Creation-Date: 2026-06-18 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: PHPVibe\n"
+"X-Domain: phpvibe-payment-email-instructions\n"
+
+msgid "Payment Email Instructions"
+msgstr ""
+
+msgid "Payment instructions"
+msgstr ""
+
+msgid "Manage your order"
+msgstr ""
+
+msgid "Payment method:"
+msgstr ""
+
+msgid "Direct bank transfer"
+msgstr ""
+
+msgid "Account name"
+msgstr ""
+
+msgid "Bank name"
+msgstr ""
+
+msgid "Account details"
+msgstr ""
+
+msgid "IBAN"
+msgstr ""
+
+msgid "BIC / Swift"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
